@@ -1,6 +1,6 @@
 {
   "board": [
-    " ",
+    "X",
     " ",
     " ",
     " ",
@@ -10,7 +10,7 @@
     " ",
     " "
   ],
-  "turn": "X",
+  "turn": "O",
   "winner": null,
   "last_player": "tilesarthak2008-sketch"
 }
